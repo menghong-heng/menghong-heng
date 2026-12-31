@@ -20,36 +20,29 @@
   <a href="https://t.me/menghong_hengg"><img src="https://img.shields.io/badge/Telegram-334155?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
-I'm a final-year Data Science student at the Institute of Technology of Cambodia. I build data pipelines, analytical dashboards, and machine learning models, with a focus on the steps that turn raw records into data people can use.
+I'm a final-year Data Science student at the Institute of Technology of Cambodia. At Cambodia’s National Institute of Public Health, I used SQL to assess data quality, documented a MySQL database and co-developed a seven-page Power BI dashboard for laboratory reporting.
 
-## Featured projects
+## Selected projects
+
+### [Scientific Research Assistant](https://github.com/menghong-heng/research-assistant)
+
+I built a Streamlit app that answers questions about scientific papers and links claims to the original PDF pages. It combines BM25 and BGE retrieval, reranks passages with MiniLM and uses Gemma through llama.cpp to generate and check answers. Readers can compare two studies and inspect the evidence behind each finding.
+
+### [Stock Market Data Pipeline](https://github.com/menghong-heng/Stock_Market_realtime/tree/feature/multi-timeframe-ml)
+
+I adapted our team’s PySpark pipeline and PostgreSQL schema for daily, weekly, monthly and yearly observations. I tracked forecasting experiments in MLflow and connected the Streamlit dashboard to the warehouse. The demo can use projected history when Finnhub historical data is unavailable.
 
 ### [Cambodia Job Market Analysis](https://github.com/menghong-heng/job-market-analysis)
 
-Built an automated ETL pipeline for **12,000+ job postings across 13 Cambodian job portals**. Modeled the data in a PostgreSQL star schema and built Power BI dashboards for salary benchmarks, in-demand skills, and regional hiring patterns.
-
-**Stack** · Python, BeautifulSoup, Pandas, SQLAlchemy, PostgreSQL, Power BI, Docker
+I led the team, built a Python pipeline to parse salary ranges, standardize locations and classify jobs, and designed the PostgreSQL schema behind our Power BI reports. The repository includes both scraped records and generated examples for demonstration.
 
 <details>
-<summary>Explore the job market data pipeline</summary>
+<summary>More projects</summary>
 
-1. **Collect** public postings from 13 Cambodian job portals using Python and BeautifulSoup.
-2. **Model** the cleaned data in PostgreSQL with fact, dimension, and summary tables.
-3. **Analyze** salary benchmarks, in-demand skills, and regional hiring patterns in Power BI.
+- [Trustpilot Sentiment Classifier](https://github.com/menghong-heng/beautiful_soup_scrape) — I trained a three-class logistic regression model on TF-IDF features and built a Streamlit app to classify reviews.
+- [E-Commerce Sales Analysis](https://github.com/menghong-heng/E_Commerce_Analysis) — I loaded sales records into MySQL and used PySpark to analyze orders, categories and monthly trends.
 
 </details>
-
-### [E-Commerce Sales Pipeline](https://github.com/menghong-heng/E_Commerce_Analysis)
-
-Built a Python pipeline to clean and load Amazon sales records into MySQL. Designed a relational schema with access controls and order fulfillment tracking.
-
-**Stack** · Python, Pandas, SQLAlchemy, MySQL, Jupyter
-
-### [Trustpilot Sentiment Classifier](https://github.com/menghong-heng/beautiful_soup_scrape)
-
-Scraped consumer reviews and trained a multiclass sentiment classifier using TF-IDF and logistic regression. The model reached **77.7% test accuracy** and **0.78 weighted F1**. Deployed a Streamlit app for live predictions.
-
-**Stack** · Python, BeautifulSoup, scikit-learn, Streamlit, Joblib
 
 ## Technical toolkit
 
@@ -59,17 +52,18 @@ Scraped consumer reviews and trained a multiclass sentiment classifier using TF-
 
 | Area | Tools and methods |
 | --- | --- |
-| Languages | Python, SQL, R, Go, TypeScript, LaTeX |
-| Data engineering | Pandas, NumPy, PySpark, SQLAlchemy, BeautifulSoup, Requests, Selenium |
-| Databases and BI | PostgreSQL, MySQL, SQLite, Power BI, Streamlit |
-| Machine learning | scikit-learn, PyTorch, TF-IDF, logistic regression, text classification |
-| Development | Docker, Docker Compose, Git, GitHub Actions, Linux, React, Next.js, Vite, Tailwind CSS, Django |
+| Programming | Python, SQL, R (coursework) |
+| Data engineering | pandas, NumPy, PySpark, SQLAlchemy, PostgreSQL, MySQL, SQLite |
+| Analytics and BI | Power BI, Power Query, Excel PivotTables, Streamlit |
+| Machine learning and NLP | scikit-learn, TF-IDF, embeddings, information retrieval, RAG |
+| Development | Git, Docker, MLflow, GitHub Actions |
 
 ## Education and credentials
 
-- **B.Eng. in Data Science** · Department of Applied Mathematics and Statistics, Institute of Technology of Cambodia
-- **Certified LLM Security Professional (CLLM SP)** · Red Team Leaders
-- **ASEAN Data Science Explorers** · SAP Analytics Cloud
+- **Bachelor of Engineering in Data Science** · Institute of Technology of Cambodia, in progress
+- **Bachelor of Education in Teaching English as a Foreign Language (TEFL)** · Institute of Foreign Languages, Royal University of Phnom Penh, in progress
+- **Certified LLM Security Professional (CLLMSP)** · Red Team Leaders
+- **SAP Analytics Cloud Training** · ASEAN Data Science Explorers 2025 Enablement Session
 
 ## GitHub activity
 
