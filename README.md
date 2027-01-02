@@ -26,7 +26,7 @@ I'm a final-year Data Science student at the Institute of Technology of Cambodia
 
 ### [Scientific Research Assistant](https://github.com/menghong-heng/research-assistant)
 
-I built a Streamlit app that answers questions about scientific papers and links claims to the original PDF pages. It combines BM25 and BGE retrieval, reranks passages with MiniLM and uses Gemma through llama.cpp to generate and check answers. Readers can compare two studies and inspect the evidence behind each finding.
+I built a Streamlit app that answers questions about scientific papers and links claims to the original PDF pages. It combines BM25 and BGE retrieval, reranks passages with MiniLM and uses Gemma through llama.cpp to generate and check answers. The [Docker Compose demo](https://github.com/menghong-heng/research-assistant#docker-demo) runs Gemma locally on an NVIDIA GPU and opens with a sample paper and question.
 
 ### [Stock Market Data Pipeline](https://github.com/menghong-heng/Stock_Market_realtime/tree/feature/multi-timeframe-ml)
 
@@ -35,6 +35,10 @@ I adapted our team’s PySpark pipeline and PostgreSQL schema for daily, weekly,
 ### [Cambodia Job Market Analysis](https://github.com/menghong-heng/job-market-analysis)
 
 I led the team, built a Python pipeline to parse salary ranges, standardize locations and classify jobs, and designed the PostgreSQL schema behind our Power BI reports. The repository includes both scraped records and generated examples for demonstration.
+
+### [Khmer Text-to-Speech](https://github.com/menghong-heng/khmer-spark-tts)
+
+I fine-tuned the Qwen2 language model in Spark-TTS 0.5B for Khmer speech synthesis over 1,500 steps in three stages, keeping BiCodec frozen. [Listen to the samples and read the Khmer transcripts](https://github.com/menghong-heng/khmer-spark-tts/tree/main/samples).
 
 <details>
 <summary>More projects</summary>
